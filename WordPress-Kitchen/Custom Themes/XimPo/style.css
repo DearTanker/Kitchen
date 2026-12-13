@@ -1,0 +1,136 @@
+/*
+Theme Name:  XimPo
+Theme URI:   https://wordpress.org/themes/twentytwentyfive/
+Description: Child Theme of Twenty Twenty-Five modified by DearTanker.
+Author:      DearTanker
+Author URI:  https://www.deartanker.com
+Template:    twentytwentyfive
+Version:     20260316.03
+*/
+
+/* Child Settings */
+
+/* @import url("https://fontsapi.zeoseven.com/159/main/result.css"); /* Sarasa Mono SC */
+@import url("https://fontsapi.zeoseven.com/147/main/result.css"); /* JiangChengLvDongSong */
+@import url("https://fontsapi.zeoseven.com/521/main/result.css"); /* JetBrains Maple Mono */
+@import url("https://fontsapi.zeoseven.com/293/main/result.css"); /* LXGW WenKai Mono */
+
+
+
+
+/* Editor Settings */
+html :where(.editor-styles-wrapper) {
+    font-family: inherit !important;
+}
+
+/* Child Style Settings */
+
+body {
+	font-family: "LXGW WenKai Mono";
+	line-height: 1.6;
+}
+
+a {
+    text-underline-offset: .3rem;
+}
+
+:root :where(a:where(:not(.wp-element-button)):hover) {
+    text-decoration: dashed underline;
+}
+
+/* Mono Fonts Settings */
+
+code, pre, p code, li code, .wp-block-code code{
+	font-family: "JetBrains Maple Mono" !important;
+}
+
+.wp-block-kevinbatdorf-code-block-pro:not(.code-block-pro-editor) pre code {
+	font-family: "JetBrains Maple Mono" !important;
+}
+
+/* Serif Fonts Settings */
+
+kbd, .wp-block-preformatted, .wp-block-quote, .wp-block-pullquote, .wp-block-verse {
+	font-family: "JiangChengLvDongSong" !important;
+}
+
+sup, sub {
+	font-size: 0.8rem;
+}
+
+p code:not(:has(mark)), li:not(.wp-block-post) code:not(:has(mark)) {
+	border-radius: 0.2rem;
+    padding: 0.2rem 0.25rem 0.2rem 0.25rem;
+    margin: 0 0.1rem;
+    background-color: #f5f5f7;
+    border: 1px solid #d2d2d7;
+}
+
+strong {
+    font-weight: 600;
+}
+
+mark {
+    border-radius: 0.2rem;
+    padding: 0.01rem 0.24rem 0.01rem 0.24rem;
+    margin: 0 0.1rem;
+}
+
+kbd {
+	text-decoration: wavy underline #666 1px;
+    text-underline-offset: 0.2rem;
+}
+
+cite::before {
+    content: "—";
+	opacity: 0.4;
+    margin-right: .8rem;
+}
+
+img.wp-smiley, img.emoji {
+    margin: 0 0.2em !important;
+    vertical-align: -0.15em !important;
+}
+
+figure {
+  text-align: center;
+}
+
+.wp-block-code {
+    border-radius: 1rem;
+	background-color: #f5f5f7;
+}
+
+.wp-block-preformatted {
+	border-radius: 0.4rem;
+	background-color: #f5f5f7;
+    padding-top: var(--wp--preset--spacing--40);
+    padding-right: var(--wp--preset--spacing--40);
+    padding-bottom: var(--wp--preset--spacing--40);
+    padding-left: var(--wp--preset--spacing--40);
+}
+
+.wp-block-verse {
+	line-height: 2;
+	border-radius: 0rem 4rem;
+	background-color: #f3f9f1;
+    padding-top: var(--wp--preset--spacing--60);
+    padding-right: var(--wp--preset--spacing--60);
+    padding-bottom: var(--wp--preset--spacing--60);
+    padding-left: var(--wp--preset--spacing--60);
+}
+
+/*
+.wp-block-image .aligncenter>figcaption, .wp-block-image .alignleft>figcaption, .wp-block-image .alignright>figcaption, .wp-block-image.aligncenter>figcaption, .wp-block-image.alignleft>figcaption, .wp-block-image.alignright>figcaption {
+    text-align: center;
+}
+*/
+
+.wp-element-caption, .wp-block-audio figcaption, .wp-block-embed figcaption, .wp-block-gallery figcaption, .wp-block-image figcaption, .wp-block-table figcaption, .wp-block-video figcaption {
+    text-align: center;
+}
+
+
+.wp-block-image img {
+    vertical-align: middle;
+}
