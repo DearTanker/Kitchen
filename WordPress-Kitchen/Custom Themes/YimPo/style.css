@@ -1,0 +1,69 @@
+/*
+Theme Name:        YimPo
+Description:       An Ipsum child theme by DearTanker.
+Author:            DearTanker
+Author URI:        https://www.deartanker.com
+Template:          ipsum
+Version:           1.2.2
+Requires at least: 7.2
+Tested up to:      7.2
+Requires PHP:      7.4
+License:           GNU General Public License v2 or later
+License URI:       https://www.gnu.org/licenses/gpl-2.0.html
+Text Domain:       yimpo
+*/
+
+@import url("https://fontsapi.zeoseven.com/147/main/result.css");
+@import url("https://fontsapi.zeoseven.com/521/main/result.css");
+@import url("https://fontsapi.zeoseven.com/293/main/result.css");
+
+body {
+	font-family: "LXGW WenKai Mono", Inter, monospace;
+}
+
+code:not(:where(.wp-block-code *, .code-block-pro-editor *)),
+pre:not(:where(.wp-block-code, .wp-block-preformatted, .wp-block-verse, .code-block-pro-editor *)) {
+	font-family: "JetBrains Maple Mono", "JetBrains Mono", monospace;
+}
+
+.wp-block-code,
+.wp-block-code code {
+	font-family: "JetBrains Maple Mono", "JetBrains Mono", monospace;
+}
+
+.wp-block-quote,
+.wp-block-pullquote,
+.wp-block-preformatted,
+.wp-block-verse,
+kbd {
+	font-family: "JiangChengLvDongSong", "STIX Two Text", serif;
+}
+
+/* Override Code Block Pro's !important font inheritance on the frontend. */
+:root .wp-block-kevinbatdorf-code-block-pro:not(.code-block-pro-editor) pre code {
+	font-family: "JetBrains Maple Mono", "JetBrains Mono", monospace !important;
+}
+
+p code:not(:has(mark)),
+li:not(.wp-block-post) code:not(:has(mark)),
+mark {
+	border-radius: 0.2rem;
+}
+
+/* Keep the child radius above Ipsum's global styles in the editor. */
+:root .wp-block-code {
+	border-radius: 1rem;
+}
+
+.wp-block-preformatted {
+	border-radius: 0.4rem;
+}
+
+.wp-block-verse {
+	border-radius: 0 4rem;
+}
+
+/* Include nested captions from older Image and Gallery blocks. */
+:is(.wp-block-audio, .wp-block-embed, .wp-block-gallery, .wp-block-image, .wp-block-table, .wp-block-video) figcaption {
+	text-align: center;
+}
