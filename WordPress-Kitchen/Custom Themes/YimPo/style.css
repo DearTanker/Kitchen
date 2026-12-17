@@ -13,24 +13,29 @@ License URI:       https://www.gnu.org/licenses/gpl-2.0.html
 Text Domain:       yimpo
 */
 
+/* 从 ZeoSeven 导入正文、代码和引用等样式所用的字体。 */
 @import url("https://fontsapi.zeoseven.com/147/main/result.css");
 @import url("https://fontsapi.zeoseven.com/521/main/result.css");
 @import url("https://fontsapi.zeoseven.com/293/main/result.css");
 
+/* 设置网站正文使用的中文等宽字体，并保留通用回退字体。 */
 body {
 	font-family: "LXGW WenKai Mono", Inter, monospace;
 }
 
+/* 设置普通代码的字体，分别为区块样式和 Code Block Pro 编辑器保留对应规则。 */
 code:not(:where(.wp-block-code *, .code-block-pro-editor *)),
 pre:not(:where(.wp-block-code, .wp-block-preformatted, .wp-block-verse, .code-block-pro-editor *)) {
 	font-family: "JetBrains Maple Mono", "JetBrains Mono", monospace;
 }
 
+/* 设置核心代码区块及其中代码文字的编程字体。 */
 .wp-block-code,
 .wp-block-code code {
 	font-family: "JetBrains Maple Mono", "JetBrains Mono", monospace;
 }
 
+/* 设置引用、拉引、预格式化、诗篇和键盘输入文字使用的衬线字体。 */
 .wp-block-quote,
 .wp-block-pullquote,
 .wp-block-preformatted,
@@ -39,31 +44,34 @@ kbd {
 	font-family: "JiangChengLvDongSong", "STIX Two Text", serif;
 }
 
-/* Override Code Block Pro's !important font inheritance on the frontend. */
+/* 在前端覆盖 Code Block Pro 使用 !important 设置的字体继承规则。 */
 :root .wp-block-kevinbatdorf-code-block-pro:not(.code-block-pro-editor) pre code {
 	font-family: "JetBrains Maple Mono", "JetBrains Mono", monospace !important;
 }
 
+/* 设置行内代码、高亮文字和列表中的代码圆角。 */
 p code:not(:has(mark)),
 li:not(.wp-block-post) code:not(:has(mark)),
 mark {
 	border-radius: 0.2rem;
 }
 
-/* Keep the child radius above Ipsum's global styles in the editor. */
+/* 提高子主题代码区块圆角规则的优先级，使其覆盖编辑器中的 Ipsum 全局样式。 */
 :root .wp-block-code {
 	border-radius: 1rem;
 }
 
+/* 设置预格式化区块的圆角。 */
 .wp-block-preformatted {
 	border-radius: 0.4rem;
 }
 
+/* 设置诗篇区块左下角和右上角的圆角。 */
 .wp-block-verse {
 	border-radius: 0 4rem;
 }
 
-/* Include nested captions from older Image and Gallery blocks. */
+/* 让图片、图库、音频、视频、嵌入和表格区块中的说明文字居中，兼容旧版嵌套结构。 */
 :is(.wp-block-audio, .wp-block-embed, .wp-block-gallery, .wp-block-image, .wp-block-table, .wp-block-video) figcaption {
 	text-align: center;
 }

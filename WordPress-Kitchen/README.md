@@ -10,6 +10,8 @@ YimPo 继承 Ipsum 的模板和全局样式，在前台和编辑器加载子主�
 
 YimPo 通过 `style.css` 从 ZeoSeven 加载并应用三种字体。正文使用 LXGW WenKai Mono，行内代码、代码块和 Code Block Pro 的前台代码使用 JetBrains Maple Mono，键盘按键、预格式化、引用、引文和诗句使用 JiangChengLvDongSong。三种字体由 CSS 直接应用，WordPress 字体库继续显示 Ipsum 提供的主题字体。
 
+YimPo 在 `theme.json` 中保留 Ipsum 的原有色卡，并在「主题」调色板末尾追加八个带有「YimPo ·」前缀的预设色。可在支持颜色设置的编辑器控件中直接选用。
+
 YimPo 沿用 XimPo 的行内代码、高亮文本、代码块、预格式化区块和诗句圆角，并将图片、图库、音频、视频、嵌入和表格区块的说明文字居中。
 
 XimPo 使用的七牛头像地址返回 HTTP 403，YimPo 使用 WordPress 默认的头像服务。如需上传 SVG，可启用具备 SVG 清理功能的插件，例如 [Safe SVG](https://wordpress.org/plugins/safe-svg/)。

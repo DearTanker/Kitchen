@@ -52,7 +52,6 @@ add_filter('emoji_svg_url', 'change_wp_emoji_svgurl');
 
 
 // 允许上传 SVG
-
 function add_svg_upload_support($mimes) {
     $mimes['svg'] = 'image/svg+xml';
     return $mimes;
