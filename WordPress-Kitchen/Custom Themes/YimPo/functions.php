@@ -3,6 +3,21 @@
 // 阻止直接访问此文件。
 defined( 'ABSPATH' ) || exit;
 
+// 替换 Gravatar 的头像地址为 Cravatar，避免被墙。
+
+if ( ! function_exists( 'get_cravatar_url' ) ) {
+    function get_cravatar_url( $url ) {
+        $sources = array(
+            'www.gravatar.com', '0.gravatar.com', '1.gravatar.com',
+            '2.gravatar.com', 'secure.gravatar.com', 'cn.gravatar.com', 'gravatar.com',
+        );
+        return str_replace( $sources, 'cravatar.com', $url );
+    }
+    add_filter( 'um_user_avatar_url_filter', 'get_cravatar_url', 1 );
+    add_filter( 'bp_gravatar_url', 'get_cravatar_url', 1 );
+    add_filter( 'get_avatar_url', 'get_cravatar_url', 1 );
+}
+
 // 前端加载子主题样式，并声明其依赖父主题样式。
 function yimpo_enqueue_styles() {
 	wp_enqueue_style( 'yimpo-style', get_stylesheet_uri(), array( 'ipsum-style' ), wp_get_theme()->get( 'Version' ) );

@@ -14,4 +14,4 @@ YimPo 在 `theme.json` 中保留 Ipsum 的原有色卡，并在「主题」调�
 
 YimPo 沿用 XimPo 的行内代码、高亮文本、代码块、预格式化区块和诗句圆角，并将图片、图库、音频、视频、嵌入和表格区块的说明文字居中。
 
-XimPo 使用的七牛头像地址返回 HTTP 403，YimPo 使用 WordPress 默认的头像服务。如需上传 SVG，可启用具备 SVG 清理功能的插件，例如 [Safe SVG](https://wordpress.org/plugins/safe-svg/)。
+YimPo 将 Gravatar 头像地址替换为 [Cravatar](https://cravatar.com/developer/api/) 的公共接口。如需上传 SVG，可启用具备 SVG 清理功能的插件，例如 [Safe SVG](https://wordpress.org/plugins/safe-svg/)。
